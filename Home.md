@@ -1,5 +1,7 @@
 Welcome to the Aperture wiki!
 
+- By Christopher Adam Lee
+
 # Aperture Design Documents
 
 * [MVP List](https://github.com/ChristopherALee/Aperture/wiki/MVP-List)
