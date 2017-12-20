@@ -1,4 +1,4 @@
-Welcome to the Aperture wiki!
+Welcome to the αperture wiki!
 
 -By Christopher Adam Lee
 
