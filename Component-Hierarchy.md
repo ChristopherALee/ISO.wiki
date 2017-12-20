@@ -25,7 +25,7 @@ Main Page View 1:
 ![](https://i.imgur.com/3s4AYVY.png)
 
 Main Page View 2:
-![](https://i.imgur.com/JWKPiQo.png)
+![](https://i.imgur.com/Cjw0djL.png)
 
 ## Discover
 * ImageIndexContainer
