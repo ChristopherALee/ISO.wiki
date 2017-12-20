@@ -1,6 +1,6 @@
 Welcome to the Aperture wiki!
 
-- By Christopher Adam Lee
+-By Christopher Adam Lee
 
 # Aperture Design Documents
 
