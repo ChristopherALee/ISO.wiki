@@ -7,7 +7,7 @@
 
 ## Main Page
 ### View 1
-![](https://i.imgur.com/kwwDcz5.png)
+![](https://i.imgur.com/5RSs34H.png)
 
 ### View 2
 ![](https://i.imgur.com/OTZHRPu.png)
