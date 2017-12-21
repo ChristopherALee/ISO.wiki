@@ -1,5 +1,5 @@
 Sample State
-
+```javascript
   {
     entities: {
       posts: {
@@ -121,3 +121,4 @@ Sample State
       log_in: ["Incorrect Username/Password combination."]
     }
   }
+```
