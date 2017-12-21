@@ -24,7 +24,7 @@
 * Discover Images
 
 Main Page View 1:
-![](https://i.imgur.com/kwwDcz5.png)
+![](https://i.imgur.com/5RSs34H.png)
 
 Main Page View 2:
 ![](https://i.imgur.com/OTZHRPu.png)
