@@ -1,4 +1,4 @@
-# Aperture Component Hierarchy
+# αperture Component Hierarchy
 
 ## General
 * App
