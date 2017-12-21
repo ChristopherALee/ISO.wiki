@@ -6,6 +6,6 @@ MVP List
 * Follows
 * Home Feed
 * Profile Page
-* Bonus: Tags
-* Bonus: Discover
-* Bonus: Notifications
+* **Bonus**: Tags
+* **Bonus**: Discover
+* **Bonus**: Notifications
