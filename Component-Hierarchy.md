@@ -41,7 +41,6 @@ Main Page View 2:
   * Likes
 * CommentsContainer
   * Comments
-
 ![](https://i.imgur.com/aMTwfrW.png)
 
 ## Upload Form
