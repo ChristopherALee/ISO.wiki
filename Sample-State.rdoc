@@ -72,6 +72,7 @@
           username: 'Batman',
           description: "I'm Batman",
           about: "Batman has many sidekicks such as Robin, Batgirl, and Nightwing."
+          profile_picture: 'image_url',
           profile_url: 'www.aperture.com/batman',
           photos: [1, 2],
           galleries: [1],
@@ -84,7 +85,8 @@
           id: 10,
           username: 'Superman',
           description: "I'm Superman",
-          about: "I'm the Man of Steel."
+          about: "I'm the Man of Steel.",
+          profile_picture: 'image_url',
           profile_url: 'www.aperture.com/superman',
           photos: [3],
           galleries: [2],
@@ -97,7 +99,8 @@
           id: 10,
           username: 'Wonderwoman',
           description: "Where's Steve?!",
-          about: "I'm an Amazonian Princess"
+          about: "I'm an Amazonian Princess",
+          profile_picture: 'image_url',
           profile_url: 'www.aperture.com/wonderwoman',
           photos: [],
           galleries: [],
@@ -121,4 +124,5 @@
       log_in: ["Incorrect Username/Password combination."]
     }
   }
+
 ```
