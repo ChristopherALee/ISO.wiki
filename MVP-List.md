@@ -1,6 +1,4 @@
-MVP List
-
-# αperture
+# αperture MVP List
 
 * Post Pictures
 * Follows
