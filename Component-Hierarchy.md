@@ -1,57 +1,46 @@
 # αperture Component Hierarchy
 
 ## General
-* App
-  * Sign Up
-  * Log In
-  * Upload
-  * NavBar
-  * Main Page
-  * Discover Page
-  * Profile Page
-  * Footer
+* `Root`
+  * App
+    * Navbar
+    * Main
+    * Footer
 
-## Session Form
-* SessionFormContainer
-  * SessionForm
+### Navbar
+* `Navbar`
+  * Components
+    * `NavSessionContainer`
+    * `NavSession`
+    * State: `session`
 
-![](https://i.imgur.com/HyZSI7o.png)
+### Session
+* `Session`
+  * `SessionFormContainer`
+  * `SessionForm`
+  * Routes: `/#/login`, `/#/signup`
 
-![](https://i.imgur.com/ltFQ7JH.png)
+### Users
+* `Home`
+  * Route: `/`
+  * State: `session`
+  * Components
+    * `ImageIndexContainer` + `ImageIndex` (for MainPage/Discover)
+* `UserProfileContainer` + `UserProfile`
+  * Route: `/:username`
+  * State: `session` + `user`
+  * Components
+    * `UserProfile`
+    * `ImageIndexContainer` + `ImageIndex` (for profile page images)
 
-## Main Page
-* Intro
-* Discover Images
+### Images
+* `ImageIndexContainer` + `ImageIndex`
+   * State: `photos`
+* `ImageItemContainer` + `ImageItem`
+   * State: `photos`
+   * Route: `/#/photos/:id`
 
-Main Page View 1:
-![](https://i.imgur.com/5RSs34H.png)
-
-Main Page View 2:
-![](https://i.imgur.com/OTZHRPu.png)
-
-## Discover
-* ImageIndexContainer
-  * ImageIndex
-![](https://i.imgur.com/3C2T2Jq.png)
-
-## Image Selection
-* ImageContainer
-  * Image
-* LikesContainer
-  * Likes
-* CommentsContainer
-  * Comments
-![](https://i.imgur.com/aMTwfrW.png)
-
-## Upload Form
-* UploadFormContainer
-  * UploadForm
-![](https://i.imgur.com/Chh5Hxp.png)
-
-## User Search
-* UserSearchIndex
-  * UserSearchIndexItem
-
-
-
-
+### Upload Form
+* `UploadFormContainer` + `UploadForm`
+   * State: `photo`
+   * Route: `/#/:username/upload`
