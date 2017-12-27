@@ -2,35 +2,35 @@
 ```javascript
   {
     entities: {
-      posts: {
+      photos: {
         1: {
           id: 1,
+          title: 'picture1',
+          description: 'this is a picture',
           image: image_url,
           author_id: 8,
-          caption: 'this is a picture',
           likes: 100,
           comments: ['comment1', 'comment2', 'comment3'],
-          gallery_id: 3,
           tags: ['tag1', 'tag2', 'tag3']
         },
         2: {
           id: 2,
+          title: 'picture2'
+          description: 'this is a picture',
           image: image_url,
           author_id: 8,
-          caption: 'this is a picture',
           likes: 50,
           comments: ['comment1', 'comment2', 'comment3'],
-          gallery_id: 4,
           tags: ['tag1', 'tag2', 'tag3']
         }
         3: {
           id: 3,
+          title: 'picture3'
+          description: 'this is a picture',
           image: image_url,
           author_id: 10,
-          caption: 'this is a picture',
           likes: 200,
           comments: ['comment1', 'comment2', 'comment3'],
-          gallery_id: 5,
           tags: ['tag1', 'tag2', 'tag3']
         }
       },
@@ -38,32 +38,20 @@
         1: {
           id: 1,
           author_id: 8
-          post: 3,
+          photo_id: 3,
           body: "I like this picture."
         }
         2: {
           id: 2,
           author_id: 10
-          post: 1,
+          photo_id: 1,
           body: "Wow look at this picture!"
         }
         3: {
           id: 3,
           author_id: 10
-          post: 2,
+          photo_id: 2,
           body: "This picture is ok."
-        }
-      },
-      galleries: {
-        1: {
-          id: 1,
-          user: 8,
-          photos: [1, 2]
-        },
-        2: {
-          id: 2,
-          user: 10,
-          photos: [3]
         }
       },
       users: {
@@ -75,7 +63,6 @@
           profile_picture: 'image_url',
           profile_url: 'www.aperture.com/batman',
           photos: [1, 2],
-          galleries: [1],
           followers: 500,
           following: [10, 12],
           affection: 9000,
@@ -89,7 +76,6 @@
           profile_picture: 'image_url',
           profile_url: 'www.aperture.com/superman',
           photos: [3],
-          galleries: [2],
           followers: 500,
           following: [8, 12],
           affection: 9000,
@@ -103,7 +89,6 @@
           profile_picture: 'image_url',
           profile_url: 'www.aperture.com/wonderwoman',
           photos: [],
-          galleries: [],
           followers: 500,
           following: [8, 10],
           affection: 9000,
@@ -124,5 +109,6 @@
       log_in: ["Incorrect Username/Password combination."]
     }
   }
+
 
 ```
