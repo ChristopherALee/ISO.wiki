@@ -1,9 +1,9 @@
 # αperture MVP List
 
 * Post Pictures
-* Follows
+* Comments
 * Home Feed
 * Profile Page
-* **Bonus**: Tags
 * **Bonus**: Discover
-* **Bonus**: Notifications
+* **Bonus**: Likes
+* **Bonus**: Follows
