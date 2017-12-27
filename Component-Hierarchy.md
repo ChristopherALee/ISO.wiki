@@ -2,10 +2,10 @@
 
 ## General
 * `Root`
-  * App
-    * Navbar
-    * Main
-    * Footer
+  * `App`
+    * `Navbar`
+    * `Main`
+    * `Footer`
 
 ### Navbar
 * `Navbar`
