@@ -10,7 +10,7 @@
   * Will show pictures they have uploaded
 ### 4. Post Pictures
   * Logged-in users can upload pictures to their profile
-  * Will have an upload interface
+  * Will have an upload interface using `paperclip` gem
 ### 5. Comments
   * Users will be able to comment on another user's photo(s)
 ### 6. Home Feed w/ Follows
