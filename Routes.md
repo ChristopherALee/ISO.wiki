@@ -18,6 +18,7 @@
 
 ### `photos`
 * `GET /api/photos` - returns all photos
+* `GET /api/photos/:id` - returns a photo
 * `POST /api/photos` - creates a photo
 * `PATCH /api/photos/:id` - edit a photo
 * `DELETE /api/photos/:id` - remove a photo
@@ -30,3 +31,7 @@
 * `POST /api/photos/:photoId/comments` - create a comment
 * `PATCH /api/photos/:photoId/comments/commentId - edit a comment
 * `DELETE /api/photos/:photoId/comments` - remove a comment
+
+### `session`
+* `CREATE /api/session`
+* `DESTROY /api/session`
