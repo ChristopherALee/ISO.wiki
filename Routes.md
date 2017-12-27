@@ -29,7 +29,7 @@
 
 ### `comments`
 * `POST /api/photos/:photoId/comments` - create a comment
-* `PATCH /api/photos/:photoId/comments/commentId - edit a comment
+* `PATCH /api/photos/:photoId/comments/commentId` - edit a comment
 * `DELETE /api/photos/:photoId/comments` - remove a comment
 
 ### `session`
