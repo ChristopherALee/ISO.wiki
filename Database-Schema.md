@@ -10,7 +10,7 @@
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
-### `pictures`
+### `photos`
 | Column Name  | Data Type | Detail |
 | ------------- | ------------- | ------------- |
 | title | string | not null |
@@ -23,7 +23,7 @@
 ### `comments`
 | Column Name  | Data Type | Detail |
 | ------------- | ------------- | ------------- |
-| picture_id | integer | not null, foreign key (belongs_to relationship to `pictures` table) |
+| photo_id | integer | not null, foreign key (belongs_to relationship to `pictures` table) |
 | author_id | integer | not null, foreign key (belongs_to relationship to `users` table |
 | body | text | not null |
 | created_at | datetime | not null |
@@ -33,7 +33,7 @@
 ### `likes`
 | Column Name  | Data Type | Detail |
 | ------------- | ------------- | ------------- |
-| picture_id | integer | not null, foreign key (belongs_to relationship to `pictures` table) |
+| photo_id | integer | not null, foreign key (belongs_to relationship to `pictures` table) |
 | liker_id | integer | not null, foreign key (belongs_to relationship to `users` table) |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
