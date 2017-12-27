@@ -1,9 +1,10 @@
 # αperture Routes
 
 ## Frontend Routes
+* `/` - initial page when not logged in
 * `/signup`
 * `/login`
-* `/users/:userId` - user profile
+* `/:username` - user profile
 * `/feed` - photo feed, homepage (followed users)
 * `/discover` - browse new/popular photos (unfollowed users)
 * `/photos/new` - post a photo
