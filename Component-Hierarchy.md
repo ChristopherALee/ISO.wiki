@@ -25,18 +25,18 @@
   * Route: `/`
   * State: `session`
   * Components
-    * `ImageIndexContainer` + `ImageIndex` (for MainPage/Discover)
+    * `PhotoIndexContainer` + `PhotoIndex` (for MainPage/Discover)
 * `UserProfileContainer` + `UserProfile`
   * Route: `/:username`
   * State: `session` + `user`
   * Components
     * `UserProfile`
-    * `ImageIndexContainer` + `ImageIndex` (for profile page images)
+    * `PhotoIndexContainer` + `PhotoIndex` (for profile page images)
 
-### Images
-* `ImageIndexContainer` + `ImageIndex`
+### Photos
+* `PhotoIndexContainer` + `PhotoIndex`
    * State: `photos`
-* `ImageItemContainer` + `ImageItem`
+* `PhotoItemContainer` + `PhotoItem`
    * State: `photos`
    * Route: `/#/photos/:id`
 
