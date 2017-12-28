@@ -1,12 +1,12 @@
-Welcome to the αperture wiki!
+Welcome to the ISO wiki!
 
 -By Christopher Adam Lee
 
-# Aperture Design Documents
+# ISO Design Documents
 
-* [MVP List](https://github.com/ChristopherALee/Aperture/wiki/MVP-List)
-* [Wireframes](https://github.com/ChristopherALee/Aperture/wiki/Wireframes)
-* [Component Hierarchy](https://github.com/ChristopherALee/Aperture/wiki/Component-Hierarchy)
-* [Schema](https://github.com/ChristopherALee/Aperture/wiki/Database-Schema)
-* [Routes](https://github.com/ChristopherALee/Aperture/wiki/Routes)
-* [Sample State](https://github.com/ChristopherALee/Aperture/wiki/Sample-State)
+* [MVP List](https://github.com/ChristopherALee/ISO/wiki/MVP-List)
+* [Wireframes](https://github.com/ChristopherALee/ISO/wiki/Wireframes)
+* [Component Hierarchy](https://github.com/ChristopherALee/ISO/wiki/Component-Hierarchy)
+* [Schema](https://github.com/ChristopherALee/ISO/wiki/Database-Schema)
+* [Routes](https://github.com/ChristopherALee/ISO/wiki/Routes)
+* [Sample State](https://github.com/ChristopherALee/ISO/wiki/Sample-State)
