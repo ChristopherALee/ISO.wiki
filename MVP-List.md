@@ -1,4 +1,4 @@
-# αperture MVP List
+# ISO MVP List
 
 αperture is an photo-sharing social media website inspired by 500px where users can upload their photos to share with the community as well as follow other users.
 
