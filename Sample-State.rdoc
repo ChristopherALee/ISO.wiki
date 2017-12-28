@@ -1,4 +1,4 @@
-= αperture Sample State
+= ISO Sample State
 ```javascript
   {
     entities: {
