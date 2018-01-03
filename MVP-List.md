@@ -14,11 +14,15 @@ ISO is a photo-sharing social media website inspired by 500px where users can up
 ### 5. Post Pictures
   * Logged-in users can upload pictures to their profile
   * Will have an upload interface using `paperclip` gem
-### 6. Comments
-  * Users will be able to comment on another user's photo(s)
+### 6. Follows
+  * Users can follow other users
 ### 7. Production Read-Me
 
 ### BONUS
+
+**Bonus**: Comments
+  * Users will be able to comment on another user's photo(s)
+
 **Bonus**: Infinite Scroll
 
 **Bonus**: Search
